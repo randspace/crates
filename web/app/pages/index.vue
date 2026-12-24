@@ -3,7 +3,7 @@
     <img src="/icon.png" alt="Crates app icon" width="96" height="96" />
     <h1>Crates</h1>
     <p>Search, explore and read Rust crates from crates.io on your phone or tablet. Unofficial client.</p>
-    <p><a class="btn" href="https://play.google.com/store/apps/details?id=io.github.randspace0.crates">Get it on Google Play</a></p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=io.github.randspace.crates">Get it on Google Play</a></p>
   </header>
   <ul>
     <li>Explore new, popular and recently updated crates, keywords and categories</li>

@@ -4,7 +4,7 @@
     <footer>
       <NuxtLink to="/">Home</NuxtLink> ·
       <NuxtLink to="/privacy">Privacy</NuxtLink> ·
-      <a href="https://github.com/randspace0/crates">Source</a>
+      <a href="https://github.com/randspace/crates">Source</a>
       <p>Not affiliated with or endorsed by crates.io or the Rust Foundation.</p>
     </footer>
   </main>

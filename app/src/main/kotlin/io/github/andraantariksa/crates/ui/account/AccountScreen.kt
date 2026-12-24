@@ -117,9 +117,9 @@ fun AccountScreen(onSignIn: () -> Unit, viewModel: AccountViewModel = koinViewMo
                     }
                     ListRow(
                         "Source code",
-                        supporting = "github.com/randspace0/crates",
+                        supporting = "github.com/randspace/crates",
                         leading = { Icon(Icons.Outlined.Code, null, tint = MaterialTheme.colorScheme.onSurfaceVariant) },
-                        onClick = { uriHandler.openUri("https://github.com/randspace0/crates") },
+                        onClick = { uriHandler.openUri("https://github.com/randspace/crates") },
                     )
                 }
             }

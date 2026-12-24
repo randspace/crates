@@ -21,7 +21,7 @@ uv run --with pillow tools/icon.py
 | Release notes | ≤ 500 chars | ✅ the release notes below (versionCode 2) |
 | Category | | Tools (or Libraries & Demo) |
 | Contact email | Required | ⬜ Fill in Play Console |
-| Website | Optional | https://github.com/randspace0/crates |
+| Website | Optional | https://github.com/randspace/crates |
 
 ## Listing text
 
@@ -69,7 +69,7 @@ MADE FOR EVERY SCREEN
 • Light, dark or system theme
 • Shows the last loaded pages when you are offline
 
-Crates talks to crates.io directly. There are no ads, no analytics and no servers of our own. The source code is on GitHub: https://github.com/randspace0/crates
+Crates talks to crates.io directly. There are no ads, no analytics and no servers of our own. The source code is on GitHub: https://github.com/randspace/crates
 
 Crates is not affiliated with or endorsed by crates.io or the Rust Foundation. "Rust" and "crates.io" are trademarks of the Rust Foundation.
 ```
@@ -89,7 +89,7 @@ Rebuilt from scratch:
 
 | Item | What to enter |
 | --- | --- |
-| Privacy policy URL | Required because the app has a login. Use [`PRIVACY.md`](../PRIVACY.md), e.g. `https://github.com/randspace0/crates/blob/master/PRIVACY.md` once merged |
+| Privacy policy URL | Required because the app has a login. Use [`PRIVACY.md`](../PRIVACY.md), e.g. `https://github.com/randspace/crates/blob/master/PRIVACY.md` once merged |
 | App access | Some features need a login. Tell reviewers: "Explore, Search and crate pages work without an account. My crates needs a crates.io account (log in with GitHub). Any GitHub account that has signed up on crates.io works." Give them a test GitHub account, or reviewers may reject the login flow as untestable |
 | Ads | No ads |
 | Content rating | IARC questionnaire: reference/tool app, no user-generated content shown beyond crate READMEs, no violence etc. Expected: Everyone / PEGI 3 |
@@ -117,7 +117,7 @@ The app has no backend, analytics or crash reporting. Requests go to crates.io a
 | Android App Bundle | `./gradlew bundleRelease` → `app/build/outputs/bundle/release/app-release.aab` |
 | Upload key | ✅ `~/Key/Crates/upload.jks` (alias `upload`), outside git. Back it up. `app/build.gradle.kts` signs `release` when `crates.storeFile`, `crates.storePassword`, `crates.keyAlias`, `crates.keyPassword` are set in `~/.gradle/gradle.properties` (or CI secrets); otherwise the build is unsigned. Play App Signing is handled by Google, this is only the upload key |
 | versionCode / versionName | 2 / 2.0. Bump `versionCode` on every upload |
-| Package name | `io.github.randspace0.crates` (`applicationId`; the Kotlin `namespace` stays `io.github.andraantariksa.crates`). Permanent once published |
+| Package name | `io.github.randspace.crates` (`applicationId`; the Kotlin `namespace` stays `io.github.andraantariksa.crates`). Permanent once published |
 | R8 / minify | Off. Optional: turn on `isMinifyEnabled` for a smaller download (Moshi codegen and Retrofit ship their own keep rules) |
 | Permissions | `INTERNET` only |
 
