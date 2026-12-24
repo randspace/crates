@@ -1,6 +1,6 @@
 # Crates
 
-[![CI](https://github.com/randspace0/crates/actions/workflows/ci.yml/badge.svg)](https://github.com/randspace0/crates/actions/workflows/ci.yml)
+[![CI](https://github.com/randspace/crates/actions/workflows/ci.yml/badge.svg)](https://github.com/randspace/crates/actions/workflows/ci.yml)
 
 An unofficial [crates.io](https://crates.io) client for Android.
 

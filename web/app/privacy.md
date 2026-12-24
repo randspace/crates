@@ -34,4 +34,4 @@ The app is a developer tool and is not directed at children.
 
 ## Contact
 
-Questions or requests: open an issue at https://github.com/randspace0/crates/issues.
+Questions or requests: open an issue at https://github.com/randspace/crates/issues.
